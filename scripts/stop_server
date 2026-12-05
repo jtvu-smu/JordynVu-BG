@@ -1,4 +1,4 @@
 #! /bin/bash
-#stop service
+#stop server
 service httpd stop
 rm -rf /var/www/html/*
